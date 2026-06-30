@@ -1,0 +1,13 @@
+{
+  "itemGroup.wardenmodneoforge": "Example Mod Tab",
+  "block.wardenmodneoforge.example_block": "Example Block",
+  "item.wardenmodneoforge.example_item": "Example Item",
+
+  "wardenmodneoforge.configuration.title": "wardenmod_neoforge Configs",
+  "wardenmodneoforge.configuration.section.wardenmodneoforge.common.toml": "wardenmod_neoforge Configs",
+  "wardenmodneoforge.configuration.section.wardenmodneoforge.common.toml.title": "wardenmod_neoforge Configs",
+  "wardenmodneoforge.configuration.items": "Item List",
+  "wardenmodneoforge.configuration.logDirtBlock": "Log Dirt Block",
+  "wardenmodneoforge.configuration.magicNumberIntroduction": "Magic Number Text",
+  "wardenmodneoforge.configuration.magicNumber": "Magic Number"
+}
